@@ -1,10 +1,12 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "My Portfolio"
 ---
 
-# Title 1 Header
-## Title 2 Header
+## About Me
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+My name is Jacob, and I’m a Data Science student at BYU-Idaho. I’m learning data analysis, programming, statistics, and data visualization. I’m interested in using data to answer questions and share useful findings.
+
+## What I’m Learning
+
+I work with R and Python to clean and explore data, create visualizations, and build statistical and machine learning models. I’m also learning to use Git and GitHub to manage and share my projects.
