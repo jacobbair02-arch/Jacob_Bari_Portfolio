@@ -1,22 +1,21 @@
-# BYUI DS Portfolio Template
-## Building a Quarto Portfolo
+# Jacob Bair | Data Analytics Portfolio
 
-A template for a portfolio developed with Quarto and hosted on GitHub.
-
-This is all configured so you only need to edit the source files in Quarto (.qmd). The website is generated and hosted automatically by GitHub.
-
-## Using this template
-
-1. Click on green button "Use this Tempalte" -> "Create a new Repo"
-
-1. Choose a name for your repository
-
-1. Important: check 'Include all branches' when creating the repository (because we will need the gh-pages branch to host the website).
-
-1. Once your repo is created, remember to update the links to your GitHub repo in _quarto.yml, replacing every instance 'your_name'.
-
-1. The first time you publish to your repo use this command line string `quarto publish gh-pages` in the vs code terminal.
+Welcome to my portfolio! I’m a Data Science student at BYU-Idaho interested in using data to answer questions and communicate useful findings.
 
 ## About Me
 
-My name is Jacob, and I am a Data Science student at BYU-Idaho. I am looking forward to learning more about data analytics, programming, and using Git and GitHub to manage my projects.
+I’m learning data analysis, programming, statistics, and data visualization. I use R and Python to clean and explore data, create visualizations, and build statistical and machine learning models. I’m also learning to use Git and GitHub to manage and share my work.
+
+## Projects
+
+*Projects go here.*
+
+## Tools and Languages
+
+- R
+- Python
+- Git and GitHub
+
+## Contact
+
+You can explore my repositories here on GitHub. I’ll continue adding projects as I learn and build new skills.
