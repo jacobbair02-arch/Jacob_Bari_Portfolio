@@ -15,6 +15,9 @@ I’m learning data analysis, programming, statistics, and data visualization. I
 - R
 - Python
 - Git and GitHub
+- SQL
+- DAX
+- VBA
 
 ## Contact
 
